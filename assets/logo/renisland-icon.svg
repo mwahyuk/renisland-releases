@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- RenIsland app icon, drawn in Renear's family style: the island in the middle of the top bar, in the
+       blue-to-green gradient, over the two tiles it opens into. Copy to assets/logo/renisland-icon.svg, then
+       regenerate the platform icons with: npx tauri icon app-icon.svg -->
+  <defs>
+    <linearGradient id="island" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect x="32" y="32" width="960" height="960" rx="224" fill="#0a0a0a"/>
+  <!-- hairline edge so the tile stays visible on dark taskbars -->
+  <rect x="36" y="36" width="952" height="952" rx="220" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="8"/>
+  <!-- the top bar's two sides and the island between them -->
+  <rect x="236" y="336" width="112" height="48" rx="24" fill="#ffffff"/>
+  <rect x="388" y="304" width="248" height="112" rx="56" fill="url(#island)"/>
+  <rect x="676" y="336" width="112" height="48" rx="24" fill="#ffffff"/>
+  <!-- the tiles of the open panel -->
+  <rect x="236" y="472" width="256" height="248" rx="56" fill="#ffffff"/>
+  <rect x="532" y="472" width="256" height="248" rx="56" fill="#ffffff" fill-opacity="0.55"/>
+</svg>

@@ -1,0 +1,22 @@
+[
+  {
+    "version": "2.0.0",
+    "date": "2026-12-22",
+    "items": [
+      {
+        "en": "First release of RenIsland, a fork of Crest 1.4.4 by Andrea Loroni, with its own icon, app ID and updates"
+      },
+      {
+        "en": "A top bar like on a Mac, beside your taskbar: the active app with its window menu, weather, tray, volume, network, battery and clock. Turn it on in Settings, Top bar",
+        "section": "topbar"
+      },
+      {
+        "en": "The Nothing style is the default: black, white and one red, with dot-matrix headings and quieter colours in every tool",
+        "section": "themes"
+      },
+      {
+        "en": "The original project's daily count, feedback form and wallpaper downloads are gone, and new recordings go to folders named RenIsland. Only the optional Files tool and Pomelo wheel still use their maker's site, once you turn them on"
+      }
+    ]
+  }
+]
