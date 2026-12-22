@@ -7,8 +7,12 @@
         "en": "First release of RenIsland, a fork of Crest 1.4.4 by Andrea Loroni, with its own icon, app ID and updates"
       },
       {
-        "en": "A top bar like on a Mac, beside your taskbar: the active app with its window menu, weather, tray, volume, network, battery and clock. Turn it on in Settings, Top bar",
+        "en": "A top bar like on a Mac: the active app with its window menu, running apps' tray icons folded behind an arrow, search, weather, volume, network, battery, quick settings and clock, each with a panel of its own. Turn it on in Settings, Top bar",
         "section": "topbar"
+      },
+      {
+        "en": "The taskbar is now a dock: apps and the Recycle Bin in the middle of the bottom edge. With the top bar on, tray, status and clock stand there, and the two together replace Windows' taskbar. The earlier look is under Settings, Dock, Shape",
+        "section": "taskbar"
       },
       {
         "en": "The Nothing style is the default: black, white and one red, with dot-matrix headings and quieter colours in every tool",

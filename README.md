@@ -5,7 +5,7 @@
 <h1 align="center">RenIsland</h1>
 
 <p align="center">
-  <b>A notch · A top bar · A taskbar, all in one style</b>
+  <b>A notch · A top bar · A dock, all in one style</b>
 </p>
 
 <p align="center">
@@ -41,12 +41,16 @@
 ### The bars
 
 <p align="center">
-  <img src="docs/media/topbar.png" width="820" alt="The top bar with the menu of the active app open: new window, minimize, restore, close and the app's windows">
+  <img src="docs/media/topbar.png" width="820" alt="The top bar with its volume panel open: the level, the outputs to choose from and the way to the volume mixer">
 </p>
 
-- **Top bar like on a Mac** (off at first, in **Settings → Top bar**): the RenIsland menu, the active app with its window menu, then weather, tray icons, volume, network, battery and clock. Choose, reorder and move each item, set the height and transparency, hide it automatically, and pick the monitors.
-- **Taskbar of its own** (off at first): replaces Windows' taskbar with one you shape yourself, floating or docked, with widgets, pinned apps, folders, previews, badges and the tray. Turn it off and Windows' taskbar is back.
-- Use the top bar with either taskbar.
+<p align="center">
+  <img src="docs/media/dock.png" width="820" alt="The dock: Start, five apps with dots under the open ones, a line and the Recycle Bin">
+</p>
+
+- **Top bar like on a Mac** (off at first, in **Settings → Top bar**): the RenIsland menu, the active app with its window menu, running apps' tray icons folded behind an arrow, search, weather, volume, network, battery, quick settings and clock. Each opens its own panel right below: the volume with your outputs, the Wi-Fi networks, the battery with brightness, the notices over the calendar. Choose, reorder and move each item, set the height and transparency, hide it automatically, and pick the monitors.
+- **Dock** (off at first, in **Settings → Dock**): your pinned and open apps in the middle of the bottom edge with the Recycle Bin at the end, growing under the pointer, with folders, window previews, badges and widgets. It can also be a floating bar, a capsule, tiles or a docked taskbar.
+- **Together they replace Windows' taskbar.** It is hidden while the dock is on and comes back when you turn the dock off or quit RenIsland. With the top bar on, the dock leaves the tray, status, clock and weather to it.
 
 ### In the notch
 
