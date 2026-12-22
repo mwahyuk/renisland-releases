@@ -1,5 +1,19 @@
 [
   {
+    "version": "2.0.1",
+    "date": "2026-12-22",
+    "items": [
+      {
+        "en": "The theme now covers the dock and the closed notch too, with Liquid Glass + as well. For the earlier black, turn off Settings, Themes, Colour the closed notch, and set Settings, Dock, Appearance, Background to Notch",
+        "section": "themes"
+      },
+      {
+        "en": "A clock, or anything else the top bar has, shows on the dock once you add it there, and Settings, Dock, Items says what stands in the top bar already",
+        "section": "taskbar"
+      }
+    ]
+  },
+  {
     "version": "2.0.0",
     "date": "2026-12-22",
     "items": [
