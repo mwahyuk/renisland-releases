@@ -1,5 +1,26 @@
 [
   {
+    "version": "2.1.0",
+    "date": "2026-12-23",
+    "items": [
+      {
+        "en": "Window layouts: put a window on a half, third, two thirds or quarter of the screen, in the middle or on the next monitor, or keep it always on top. In the menu of the app in the top bar, and with a right click on an app in the dock",
+        "section": "taskbar"
+      },
+      {
+        "en": "Receive from your phone: the Shelf's QR code now works both ways, for files, text and links, with no app on the phone. Files land in Downloads\\RenIsland and on the Shelf, text on the clipboard"
+      },
+      {
+        "en": "Glass for the top bar: Glass or Liquid Glass + over a live view of the screen behind it, in Settings, Top bar, Appearance. Windows 11 24H2 or later",
+        "section": "topbar"
+      },
+      {
+        "en": "A fourth style, Renear: matte black or warm white with thin lines and one violet, in Settings, Themes, Style",
+        "section": "themes"
+      }
+    ]
+  },
+  {
     "version": "2.0.1",
     "date": "2026-12-22",
     "items": [

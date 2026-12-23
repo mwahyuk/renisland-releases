@@ -48,7 +48,7 @@
   <img src="docs/media/dock.png" width="820" alt="The dock: Start, five apps with dots under the open ones, a line and the Recycle Bin">
 </p>
 
-- **Top bar like on a Mac** (off at first, in **Settings → Top bar**): the RenIsland menu, the active app with its window menu, running apps' tray icons folded behind an arrow, search, weather, volume, network, battery, quick settings and clock. Each opens its own panel right below: the volume with your outputs, the Wi-Fi networks, the battery with brightness, the notices over the calendar. Choose, reorder and move each item, set the height and transparency, hide it automatically, and pick the monitors.
+- **Top bar like on a Mac** (off at first, in **Settings → Top bar**): the RenIsland menu, the active app with its window menu, running apps' tray icons folded behind an arrow, search, weather, volume, network, battery, quick settings and clock. Plain, see-through, or glass over a live view of the screen behind it. Each opens its own panel right below: the volume with your outputs, the Wi-Fi networks, the battery with brightness, the notices over the calendar. Choose, reorder and move each item, set the height and transparency, hide it automatically, and pick the monitors.
 - **Dock** (off at first, in **Settings → Dock**): your pinned and open apps in the middle of the bottom edge with the Recycle Bin at the end, growing under the pointer, with folders, window previews, badges and widgets. It can also be a floating bar, a capsule, tiles or a docked taskbar.
 - **Together they replace Windows' taskbar.** It is hidden while the dock is on and comes back when you turn the dock off or quit RenIsland. With the top bar on, the dock leaves the tray, status, clock and weather to it.
 
@@ -56,7 +56,7 @@
 
 - **Music:** cover, controls, an equalizer that follows the sound, and synced lyrics.
 - **Time:** timers and focus rounds, clocks for up to 12 cities, a calendar (ICS or CalDAV) with a join button, break reminders, habits and water.
-- **Writing and files:** to-dos with reminders, notes, a scratchpad, clipboard history that is never written to disk, a shelf for files and sending them to your phone by QR code.
+- **Writing and files:** to-dos with reminders, notes, a scratchpad, clipboard history that is never written to disk, a shelf for files, and sharing files, text and links with your phone both ways by QR code.
 - **Everyday:** weather, a notebook calculator, unit and currency converter, a colour picker, a translator and a launcher.
 - **For developers:** a terminal, hardware readings, listening ports, AI usage limits, a chat with your own API key or a local model, Claude Code sessions, GitHub and LeetCode activity.
 - **Capture:** screenshots, screen and sound recordings, a camera mirror, and finding text on the screen.
@@ -69,7 +69,7 @@
   <img src="docs/media/settings.png" width="820" alt="The settings window on Themes in the Nothing style">
 </p>
 
-- **Three styles:** Nothing in dark or light, and Classic and Material with fifteen themes and a colour editor. A day and night switch works in all of them.
+- **Four styles:** Nothing and Renear in dark or light, and Classic and Material with nineteen themes and a colour editor. A day and night switch works in all of them.
 - **Any edge, any monitor:** size of the notch and of each panel, and rules per app and for full-screen windows.
 - **13 languages** and **plugins** you write in HTML, CSS and JavaScript ([docs/plugins.md](docs/plugins.md)).
 
@@ -134,6 +134,7 @@ RenIsland is a modified version of [Crest](https://github.com/andrealo20/crest) 
 - Pinyin for Chinese lyrics comes from [rust-pinyin](https://github.com/mozillazg/rust-pinyin) (MIT, [licenses/pinyin-MIT.txt](licenses/pinyin-MIT.txt)). Kanji readings use [JMdict](https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project) by the Electronic Dictionary Research and Development Group (CC BY-SA 4.0) in the [jmdict-simplified](https://github.com/scriptin/jmdict-simplified) format, downloaded on demand and not shipped with RenIsland.
 - The text is set in [Inter](https://github.com/rsms/inter) (SIL Open Font License 1.1, [licenses/Inter-OFL.txt](licenses/Inter-OFL.txt)), bundled through Fontsource.
 - The Nothing style is set in [Doto](https://github.com/oliverlalan/Doto), [Space Grotesk](https://github.com/floriankarsten/space-grotesk) and [Space Mono](https://github.com/googlefonts/spacemono) (SIL Open Font License 1.1, [licenses/Doto-OFL.txt](licenses/Doto-OFL.txt), [licenses/SpaceGrotesk-OFL.txt](licenses/SpaceGrotesk-OFL.txt), [licenses/SpaceMono-OFL.txt](licenses/SpaceMono-OFL.txt)).
+- The Renear style is set in [DM Sans](https://github.com/googlefonts/dm-fonts) and [Geist](https://github.com/vercel/geist-font) (SIL Open Font License 1.1, [licenses/DMSans-OFL.txt](licenses/DMSans-OFL.txt), [licenses/Geist-OFL.txt](licenses/Geist-OFL.txt)), latin and latin-ext only.
 - The icons are [Phosphor](https://github.com/phosphor-icons/react) (MIT, [licenses/Phosphor-MIT.txt](licenses/Phosphor-MIT.txt)).
 - The Material style follows [Stellaria](https://github.com/SMIDR76/stellaria-windows) (GPL-3.0, license text in [licenses/Stellaria-LICENSE](licenses/Stellaria-LICENSE)), itself a port of [Caelestia](https://github.com/caelestia-dots/shell) by the caelestia-dots contributors (GPL-3.0); the contour background and the navigation mark of the settings window and the load shapes of the Hardware tool are adapted from Stellaria's code. The contour shader's hash starts with David Hoskins's integer hash, whose own page could not be read; its license is taken from the MIT notice of his [Hash without Sine](https://www.shadertoy.com/view/4djSRW) (license text in [licenses/HashWithoutSine-MIT.txt](licenses/HashWithoutSine-MIT.txt)).
 - Its colours are computed with [material-color-utilities](https://github.com/material-foundation/material-color-utilities) by Google (Apache-2.0, [licenses/material-color-utilities-Apache-2.0.txt](licenses/material-color-utilities-Apache-2.0.txt)).
