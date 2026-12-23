@@ -48,8 +48,8 @@
   <img src="docs/media/dock.png" width="820" alt="The dock: Start, five apps with dots under the open ones, a line and the Recycle Bin">
 </p>
 
-- **Top bar like on a Mac** (off at first, in **Settings → Top bar**): the RenIsland menu, the active app with its window menu, running apps' tray icons folded behind an arrow, search, weather, volume, network, battery, quick settings and clock. Plain, see-through, or glass over a live view of the screen behind it. Each opens its own panel right below: the volume with your outputs, the Wi-Fi networks, the battery with brightness, the notices over the calendar. Choose, reorder and move each item, set the height and transparency, hide it automatically, and pick the monitors.
-- **Dock** (off at first, in **Settings → Dock**): your pinned and open apps in the middle of the bottom edge with the Recycle Bin at the end, growing under the pointer, with folders, window previews, badges and widgets. It can also be a floating bar, a capsule, tiles or a docked taskbar.
+- **Top bar like on a Mac** (off at first, in **Settings → Top bar**): the RenIsland menu, the active app with its window menu, running apps' tray icons folded behind an arrow, search, weather, prayer times, volume, network, battery, quick settings and clock. Plain, see-through, or glass over a live view of the screen behind it. Each opens its own panel right below: the volume with your outputs, the Wi-Fi networks, the battery with brightness, the notices over the calendar. Choose, reorder and move each item, set the height and transparency, hide it automatically, and pick the monitors.
+- **Dock** (off at first, in **Settings → Dock**): your pinned and open apps in the middle of the bottom edge with the Recycle Bin at the end, growing under the pointer, with folders, window previews, badges and widgets. It can also be a floating bar, a capsule, tiles or a docked taskbar, with its icons in their own colours, on even tiles or in greys, and seven ready-made styles.
 - **Together they replace Windows' taskbar.** It is hidden while the dock is on and comes back when you turn the dock off or quit RenIsland. With the top bar on, the dock leaves the tray, status, clock and weather to it.
 
 ### In the notch
@@ -57,7 +57,7 @@
 - **Music:** cover, controls, an equalizer that follows the sound, and synced lyrics.
 - **Time:** timers and focus rounds, clocks for up to 12 cities, a calendar (ICS or CalDAV) with a join button, break reminders, habits and water.
 - **Writing and files:** to-dos with reminders, notes, a scratchpad, clipboard history that is never written to disk, a shelf for files, and sharing files, text and links with your phone both ways by QR code.
-- **Everyday:** weather, a notebook calculator, unit and currency converter, a colour picker, a translator and a launcher.
+- **Everyday:** weather, prayer times for Indonesia with a reminder and your own call to prayer, a notebook calculator, unit and currency converter, a colour picker, a translator and a launcher.
 - **For developers:** a terminal, hardware readings, listening ports, AI usage limits, a chat with your own API key or a local model, Claude Code sessions, GitHub and LeetCode activity.
 - **Capture:** screenshots, screen and sound recordings, a camera mirror, and finding text on the screen.
 - **Notices:** Windows notifications in the notch with their history, and `crest-notify`, a command that lets your scripts send their own.

@@ -1,5 +1,31 @@
 [
   {
+    "version": "2.2.0",
+    "date": "2026-12-23",
+    "items": [
+      {
+        "en": "Prayer times for every city and regency in Indonesia, from the Ministry of Religious Affairs: the next prayer with a countdown, a reminder before and at the time, and a sound, your own call to prayer included. Off at first: turn it on in Settings, Tools",
+        "section": "prayer"
+      },
+      {
+        "en": "The top bar can show the next prayer: add it in Settings, Top bar, Items",
+        "section": "topbar"
+      },
+      {
+        "en": "Icons in one style for the dock: on tiles of one size, or without their colours, in Settings, Dock, Appearance",
+        "section": "taskbar-look"
+      },
+      {
+        "en": "Seven ready-made dock styles, one click each, in Settings, Dock, Appearance",
+        "section": "taskbar-look"
+      },
+      {
+        "en": "One choice for when the dock hides, and how long it waits before it hides and before it comes back, in Settings, Dock, General",
+        "section": "taskbar"
+      }
+    ]
+  },
+  {
     "version": "2.1.0",
     "date": "2026-12-23",
     "items": [
