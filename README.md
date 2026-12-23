@@ -50,7 +50,8 @@
 
 - **Top bar like on a Mac** (off at first, in **Settings → Top bar**): the RenIsland menu, the active app with its window menu, running apps' tray icons folded behind an arrow, search, weather, prayer times, volume, network, battery, quick settings and clock. Plain, see-through, or glass over a live view of the screen behind it. Each opens its own panel right below: the volume with your outputs, the Wi-Fi networks, the battery with brightness, the notices over the calendar. Choose, reorder and move each item, set the height and transparency, hide it automatically, and pick the monitors.
 - **Dock** (off at first, in **Settings → Dock**): your pinned and open apps in the middle of the bottom edge with the Recycle Bin at the end, growing under the pointer, with folders, window previews, badges and widgets. It can also be a floating bar, a capsule, tiles or a docked taskbar, with its icons in their own colours, on even tiles or in greys, and seven ready-made styles.
-- **Together they replace Windows' taskbar.** It is hidden while the dock is on and comes back when you turn the dock off or quit RenIsland. With the top bar on, the dock leaves the tray, status, clock and weather to it.
+- **Live wallpaper** (off at first, in **Settings → Live wallpaper**): a dot-matrix clock with the weather, calendar, timer, to-dos and prayer times on the desktop, behind your icons, on the monitors you pick. Tick off a task or start the timer right there.
+- **Together the top bar and the dock replace Windows' taskbar.** It is hidden while the dock is on and comes back when you turn the dock off or quit RenIsland. With the top bar on, the dock leaves the tray, status, clock and weather to it.
 
 ### In the notch
 

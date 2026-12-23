@@ -1,5 +1,25 @@
 [
   {
+    "version": "2.3.0",
+    "date": "2026-12-23",
+    "items": [
+      {
+        "en": "A live wallpaper for your desktop: a large dot-matrix clock with the weather, calendar, timer, to-dos and prayer times on black or white, behind your icons. Tick off a task or start the timer right on the desktop. Off at first, for each monitor on its own, in Settings, Live wallpaper",
+        "section": "desk"
+      },
+      {
+        "en": "The closed notch hangs from the screen edge with rounder corners and a soft curve at each side"
+      },
+      {
+        "en": "The open panel is lower and wider: the tools stand in the top row, and Overview shows its parts side by side. Settings, Window, Tool bar brings the old places back",
+        "section": "window"
+      },
+      {
+        "en": "The notch stays in front of the top bar and the dock, on every monitor. Its copy on a second monitor could end up behind the bar"
+      }
+    ]
+  },
+  {
     "version": "2.2.0",
     "date": "2026-12-23",
     "items": [
