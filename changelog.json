@@ -1,5 +1,25 @@
 [
   {
+    "version": "2.5.0",
+    "date": "2026-12-23",
+    "items": [
+      {
+        "en": "The live wallpaper can be a drawn room: city at night, library at night, a room, cork board, rainy café, gaming desk, Christmas or New Year, or your own photo. Choose Room under Style in Settings, Live wallpaper",
+        "section": "desk"
+      },
+      {
+        "en": "Furnish it right on the desktop: Set up brings the room in front of your windows, where you add, move, resize and remove widgets with the mouse or the keyboard, and undo a step"
+      },
+      {
+        "en": "Fourteen widgets for the room: clock, weather, calendar, to-dos, timer, prayer times, sticky notes, photos, radio, music, water, habits, PC load and Screen Time"
+      },
+      {
+        "en": "The Christmas and New Year rooms can come up by themselves on their days. Off at first",
+        "section": "desk"
+      }
+    ]
+  },
+  {
     "version": "2.4.0",
     "date": "2026-12-23",
     "items": [

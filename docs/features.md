@@ -360,10 +360,25 @@ Details: [themes.md](themes.md).
 
 **Settings → Live wallpaper** puts a page of RenIsland's on the desktop, behind the icons and over the wallpaper, which stays as it is (Windows, off by default).
 
+- **Style**: **Room** draws a room whose things are widgets; **Dots** shows a dot-matrix clock on black or white. Whoever had the wallpaper on before the rooms came keeps the dots.
+
+**Room**
+
+- **Rooms**: room, cork board, rainy café, gaming desk, Christmas, New Year, city at night and library at night, all drawn for RenIsland, or a photo of your own. The room, the café and others grow dark between evening and morning; the city and the library are black with one red and light made of dots, at any hour, and their widgets follow. **Christmas and New Year by themselves** hangs the Christmas room from 1 to 26 December and the New Year room until 3 January, then yours again (off by default).
+- **Widgets**: clock (hands or digits), weather, calendar, to-dos, timer, prayer times, sticky notes, photos, radio, music, water, habits, PC load and Screen Time. Notes and photos can be there several times, up to 40 widgets in all.
+- **Set up** opens the room over all windows on the monitor the pointer is on. Drag a widget to move it, pull its corner to size it, and use the bar at the bottom to add widgets, change the room, put everything back or undo. With the keyboard: Tab to a widget, the arrows move it (Shift for larger steps), + and - size it, Enter goes to its own buttons, Delete removes it, Ctrl+Z undoes, Escape leaves. Every change is saved at once. Each room remembers its own places; the widgets are the same in all of them.
+- **Photos** are copied, made smaller, into `desk-pictures` in RenIsland's data folder, without what the camera wrote into them. The original stays untouched, and a copy no widget or background uses any more is deleted at the next start.
+- **React to clicks** also starts and stops the radio, controls the music, logs a bottle of water (the plant grows with the day's amount) and ticks off habits. To-dos, notes, habits and Screen Time are left out in presentation mode, as below.
+
+**Dots**
+
 - **Content**: the time and date in large dot-matrix figures, the weather, the month, the timer, the open to-dos of the current project and the prayer times. Each has its switch. The weather shows for the place set in Settings, or else for one looked up from your IP address, as the Weather tool does. The prayer times show once a city is picked, and their reminders come with them.
 - **Background**: black or white, with one red for today, the running timer and the next prayer.
+
+**Both**
+
 - **Monitors** (with more than one): the monitors it covers, the main one at first. The others keep their wallpaper, also one of another program. If none of the chosen monitors is connected, the main one is covered.
-- **React to clicks** (on by default): tick off a task (a second click within five seconds takes it back), start, pause and reset the timer, or click the weather, the month or the city to open that tool in the notch. A click on a desktop icon stays the icon's, and the desktop's own menu works as before. The wallpaper cannot be reached with the keyboard; everything on it is in the notch's tools too.
+- **React to clicks** (on by default): tick off a task (a second click within five seconds takes it back), start and pause the timer (the dots also reset it), or click the weather, the month or the city to open that tool in the notch. A click on a desktop icon stays the icon's, and the desktop's own menu works as before. The wallpaper cannot be reached with the keyboard; everything on it is in the notch's tools too.
 - The to-dos are left out in presentation mode and while **Hide RenIsland from screen sharing and recordings** is on: Windows cannot keep a part of the desktop out of a capture, so the rest of the wallpaper stays visible there.
 - While windows cover it, it neither counts seconds nor follows the pointer.
 
