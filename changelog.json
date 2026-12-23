@@ -1,5 +1,35 @@
 [
   {
+    "version": "2.4.0",
+    "date": "2026-12-23",
+    "items": [
+      {
+        "en": "Pin what you copied: a pinned entry stays until you remove it, also across restarts. Pins are saved unencrypted on this PC"
+      },
+      {
+        "en": "The Shelf never drops anything by itself. Files you drop get three buttons: pack into a zip, move to a folder, or to the Recycle Bin"
+      },
+      {
+        "en": "Hide what an app's notices say: the eye beside the app in Settings, Notices. The notch then shows only that something came",
+        "section": "notices"
+      },
+      {
+        "en": "Two new tools, off at first: Radio, with stations from around the world, and Bookmarks for your web links",
+        "section": "tools"
+      },
+      {
+        "en": "Settings in clearer groups: Notch, Tools and Desktop. Every setting is still there, and the gear beside a tool leads to its options"
+      },
+      {
+        "en": "The notch can step aside for the pointer, so you can click what is behind it. Off at first, in Settings, Open notch",
+        "section": "open"
+      },
+      {
+        "en": "A click on the clock in the closed notch opens Overview instead of the timer"
+      }
+    ]
+  },
+  {
     "version": "2.3.0",
     "date": "2026-12-23",
     "items": [
@@ -11,8 +41,8 @@
         "en": "The closed notch hangs from the screen edge with rounder corners and a soft curve at each side"
       },
       {
-        "en": "The open panel is lower and wider: the tools stand in the top row, and Overview shows its parts side by side. Settings, Window, Tool bar brings the old places back",
-        "section": "window"
+        "en": "The open panel is lower and wider: the tools stand in the top row, and Overview shows its parts side by side. Settings, Open notch, Tool bar brings the old places back",
+        "section": "open"
       },
       {
         "en": "The notch stays in front of the top bar and the dock, on every monitor. Its copy on a second monitor could end up behind the bar"

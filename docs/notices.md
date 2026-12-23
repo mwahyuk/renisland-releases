@@ -69,7 +69,7 @@ Titles are cut to 256 characters, texts to 4000, a message to 64 KB. A question 
 
 ### Custom parts in the closed row
 
-`crest-notify part` puts a small part of your own in the closed notch's row, next to the clock and the timer: an icon, a short text and an optional progress bar. It stays until you clear it, its time runs out or RenIsland quits. Turn on **Script parts (crest-notify)** under **Settings → Display** and place it among the other parts.
+`crest-notify part` puts a small part of your own in the closed notch's row, next to the clock and the timer: an icon, a short text and an optional progress bar. It stays until you clear it, its time runs out or RenIsland quits. Turn on **Script parts (crest-notify)** under **Settings → Closed notch** and place it among the other parts.
 
 ```text
 # set (the same id updates it)
