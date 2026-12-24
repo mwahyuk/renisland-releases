@@ -1,5 +1,33 @@
 [
   {
+    "version": "2.7.0",
+    "date": "2026-12-24",
+    "items": [
+      {
+        "en": "Four new rooms for the live wallpaper: synthwave, a music studio, a spaceship cockpit and a vanity",
+        "section": "desk"
+      },
+      {
+        "en": "Eleven new things for the room: a terminal you type in right on the desktop, a camera mirror that stays closed until you click it, your apps and bookmarks, world clocks, a countdown, AI usage, GitHub, a cat, a lamp and an aquarium",
+        "section": "desk"
+      },
+      {
+        "en": "Force close in the dock's right-click menu ends an app at once, also one that went on in the background after you closed it. Unsaved work is lost",
+        "section": "taskbar"
+      },
+      {
+        "en": "The settings are tidier: every page has its name on top, the groups fold, the list is wider and the Dock is in the Desktop group"
+      },
+      {
+        "en": "Choose tools lists the tools in use first, then the switched off ones",
+        "section": "tools"
+      },
+      {
+        "en": "RenIsland takes less memory at rest: the top bar, the wallpaper and the notch give it back after a while"
+      }
+    ]
+  },
+  {
     "version": "2.6.0",
     "date": "2026-12-24",
     "items": [
