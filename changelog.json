@@ -1,5 +1,36 @@
 [
   {
+    "version": "2.6.0",
+    "date": "2026-12-24",
+    "items": [
+      {
+        "en": "The Dock works like the one on a Mac: icons grow under the pointer, their neighbours move aside and the Dock widens. Set the size in the Dock's settings",
+        "section": "taskbar"
+      },
+      {
+        "en": "Share with phone shows its QR code beside your cards, goes on while the notch is closed, and a notice says what came in"
+      },
+      {
+        "en": "Share with phone no longer fails over a file that was moved or deleted: it is marked Missing and the rest is shared"
+      },
+      {
+        "en": "The notices have a bell beside the pin instead of a place among the tools. A red dot says that something new came"
+      },
+      {
+        "en": "Give the notch's eyes a colour of your own"
+      },
+      {
+        "en": "The calendar is larger than the to-dos beside it, in the notch, the Dock's panel and the room wallpaper"
+      },
+      {
+        "en": "The weather shows today's hours large and the week as a small strip"
+      },
+      {
+        "en": "The bar for setting up the room floats: drag it anywhere clear of the Dock, or fold it"
+      }
+    ]
+  },
+  {
     "version": "2.5.0",
     "date": "2026-12-23",
     "items": [
