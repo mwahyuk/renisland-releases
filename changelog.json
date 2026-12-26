@@ -1,5 +1,19 @@
 [
   {
+    "version": "2.10.0",
+    "date": "2026-12-26",
+    "items": [
+      { "en": "A tool menu, for a notch with many tools: search, groups, and favourites on the bar that you drag into order. Off at first; switch it on under Open notch", "section": "open" },
+      { "en": "An icon dragged along the dock follows the pointer, and the others make room for it", "section": "taskbar" },
+      { "en": "Ren Link shows the whole of a notification: all its text, a chat's last messages, its picture, its buttons and Reply", "section": "tools" },
+      { "en": "Ren Link keeps the notifications on the phone for 30 days, by day and with a search. Choose 7 or 90 days or switch it off in its settings under Notifications, where Group by app is new too", "section": "tools" },
+      { "en": "To-dos and notes can be kept the same on the PC and the phone, the PC can make the phone ring, and the phone can control the PC's song, volume and lock. The first and the last are off until you allow them on both", "section": "tools" },
+      { "en": "Calls, timers, navigation and downloads show on Ren Link's island, and a one-time code can be copied with one tap", "section": "tools" },
+      { "en": "Ren Link plays an adhan of your own for each prayer and can say a word 5 to 15 minutes before", "section": "prayer" },
+      { "en": "New in Ren Link too: a trash for to-dos and notes, groups for bookmarks, a backup, a widget, a quick settings tile, and English or Indonesian", "section": "tools" }
+    ]
+  },
+  {
     "version": "2.9.0",
     "date": "2026-12-26",
     "items": [

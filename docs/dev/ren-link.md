@@ -63,8 +63,33 @@ Every JSON object has `t`. A receiver ignores a `t` it does not know and leaves 
 | `reply` | PC | `key`, `text` (2000) |
 | `dismiss` | PC | `key` |
 | `text` | both | `text` (65536 bytes of UTF-8 at most), goes to the other clipboard |
+| `ring` | PC | `on`: ring loudly, or stop |
+| `ringing` | phone | `on`: whether it does. A phone that is too old for `ring` sends nothing, which the PC tells its user after 4 s |
+| `wants` | phone | `sync`, `control`: what the phone's user has switched on. Sent once either is on and after every change |
+| `allows` | PC | `sync`, `control`: what the PC's user allows, sent as the answer to `wants` and after every change |
+| `have` | both | `kind` (`task` or `note`), `all`: an object of `id` to `changed` with at most 1000 entries, `ask`: whether the other side should answer with its own |
+| `item` | both | `kind`, `item` as below |
+| `do` | phone | `do`: `look`, `play` (or pause), `next`, `prev`, `volume` with `to` 0 to 100, `mute` with `to` 0 or 1, `lock` |
+| `pc` | PC | `title` (null when nothing plays), `artist`, `playing`, `volume` 0 to 100, `muted`. The answer to every `do`, and for two minutes after the last one also sent when the song changes |
 | `file` | both | `id` 32 bit, odd from the PC and even from the phone, `name`, `size` up to 2 GiB; its pieces follow in order, mixed with other frames |
 | `fileEnd` | sender | `id`, all pieces sent |
 | `fileOk`, `fileErr` | receiver | `id`; `fileErr` also comes from a sender that gives up |
+
+## To-dos and notes on both
+
+Nothing of `have` and `item` counts before both users want it: the phone's switch **To-dos and notes** and the PC's **Sync to-dos and notes**. The PC forgets its yes when another phone is paired, and its backup does not hold it. The same holds for `do` with **Control the PC**; there is no command to unlock, start a program or type.
+
+An item is `id` (100), `text` (500 for a to-do, 20000 for a note), `changed` ms and, where it has them, `done`, `due` and `at` of a to-do, `base` of a note, and `gone` ms when it is in the trash. An item that breaks a limit is refused as a whole. The PC takes no new item from the phone once it keeps 3000 of a kind, deleted ones included, or a million characters of notes.
+
+After `allows` with `sync`, the phone sends its `have` with `ask` for both kinds. The PC answers with its own `have` without `ask` and with the items that the phone lacks or has in an older state; the phone then does the same. Later every change goes across as an `item` at once.
+
+- The later `changed` wins. A side that alters an item always gives it a later time than it had, even when the other clock is ahead.
+- A change is known by when it was made, also when the other device was away then.
+- `base` is the `changed` that both last had in common. A note altered on both sides since then stays as two: the side whose words are older keeps them under a new id.
+- A deleted item stays as an id with `gone` for 180 days, so that it is not brought back, and its words for 30 days.
+- The PC's one note of the Notes tool has the id `pc`. Deleting it on the phone leaves the text on the PC; emptying it on the PC puts it in the phone's trash. A to-do or note that is longer on the PC than the phone keeps stays there as it is, and the phone's version of it does not replace it.
+- A to-do from the phone goes to the PC's first project. Its star, colour and project stay the PC's own matter, a note's pin the phone's.
+
+## Files
 
 The receiver never uses the file's name as a path: it cleans it, puts the file in its own folder and never over another one. A file whose bytes do not add up to `size` is deleted.
