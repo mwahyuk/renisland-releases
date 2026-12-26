@@ -58,6 +58,7 @@
 - **Music:** cover, controls, an equalizer that follows the sound, and synced lyrics.
 - **Time:** timers and focus rounds, clocks for up to 12 cities, a calendar (ICS or CalDAV) with a join button, break reminders, habits and water.
 - **Writing and files:** to-dos with reminders, notes, a scratchpad, clipboard history that is never written to disk, a shelf for files, and sharing files, text and links with your phone both ways by QR code.
+- **Your Android phone:** its battery, song and notifications in the notch, and files both ways, through its own app Ren Link, which has an island for the phone too.
 - **Everyday:** weather, prayer times for Indonesia with a reminder and your own call to prayer, a notebook calculator, unit and currency converter, a colour picker, a translator and a launcher.
 - **For developers:** a terminal, hardware readings, listening ports, AI usage limits, a chat with your own API key or a local model, Claude Code sessions, GitHub and LeetCode activity.
 - **Capture:** screenshots, screen and sound recordings, a camera mirror, and finding text on the screen.
@@ -143,6 +144,7 @@ RenIsland is a modified version of [Crest](https://github.com/andrealo20/crest) 
 - Its icons are [Material Symbols Rounded](https://github.com/google/material-design-icons) by Google (Apache-2.0, [licenses/MaterialSymbols-Apache-2.0.txt](licenses/MaterialSymbols-Apache-2.0.txt)). RenIsland ships outlines drawn from the font for the icons it uses.
 - The calendar maps Windows time zone names to IANA names with the table from [jiff](https://github.com/BurntSushi/jiff) (MIT, [licenses/jiff-LICENSE](licenses/jiff-LICENSE)), which also supplies the time zone database.
 - The QR code that sends Shelf files to a phone comes from [qrcodegen](https://www.nayuki.io/page/qr-code-generator-library) by Project Nayuki (MIT, [licenses/qrcodegen-MIT.txt](licenses/qrcodegen-MIT.txt)).
+- Ren Link, the phone app, reads that code with [ZXing](https://github.com/zxing/zxing) (Apache-2.0, [licenses/ZXing-Apache-2.0.txt](licenses/ZXing-Apache-2.0.txt)) and plays the radio with [Media3 ExoPlayer](https://github.com/androidx/media) (Apache-2.0, [licenses/Media3-Apache-2.0.txt](licenses/Media3-Apache-2.0.txt)).
 - The wallpapers are not part of RenIsland's code and not under its GPL-3.0: 18 photos from [Unsplash](https://unsplash.com) under the Unsplash License, each credited to its photographer ([src/assets/wallpapers/CREDITS.md](src/assets/wallpapers/CREDITS.md)). The full-size pictures are downloaded on first use, not shipped with RenIsland.
 - The Files tool's program, `pomelo-engine.exe`, is made from Pomelo by Andrea Loroni: it is closed source, not part of RenIsland's code and not under its GPL-3.0, and it is downloaded on request, not shipped with RenIsland. This repository holds only the bridge that starts it ([docs/features.md](docs/features.md#files)).
 - Weather data is by [Open-Meteo.com](https://open-meteo.com/), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the installer carries the licence texts in `LICENSE` and `licenses/`.

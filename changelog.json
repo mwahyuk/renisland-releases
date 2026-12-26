@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.8.0",
+    "date": "2026-12-26",
+    "items": [
+      { "en": "Phone, a new tool, keeps your Android phone at hand through its own app, Ren Link: battery, the song with its buttons, notifications to answer or clear, and text and files both ways. Pair it once with a QR code; the connection is encrypted and stays on your Wi-Fi. Switch it on under Choose tools", "section": "tools" },
+      { "en": "Ren Link has an island of its own around the phone's front camera, which also works without the PC: calendar, to-dos with reminders, notes, bookmarks, prayer times for Indonesia, internet radio, the song and new notifications", "section": "tools" },
+      { "en": "Ren Link is the file RenLink_2.8.0.apk on the release page, for Android 10 and later", "section": "tools" }
+    ]
+  },
+  {
     "version": "2.7.1",
     "date": "2026-12-26",
     "items": [

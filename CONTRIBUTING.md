@@ -28,6 +28,7 @@ npm test           # frontend tests
 npm run typecheck  # before every commit
 npm run i18n       # finds German text outside t() and ids missing from en.json (add --fix for TODO entries)
 cd src-tauri && cargo test   # backend tests
+cd android && ./gradlew testDebugUnitTest lintDebug   # the phone app, with a JDK and the Android SDK
 ```
 
 In the browser, `?showcase` switches to English with curated demo data (music, Discord call, portfolio, chat).
@@ -74,6 +75,7 @@ The wallpaper collection's full-size pictures are in the release `wallpapers-1` 
 ```
 src/            React frontend: notch shape, tools, design tokens, i18n
 src-tauri/      Rust backend: window, hit testing, tray and the Windows APIs
+android/        Ren Link, the phone app of the Phone tool (Kotlin); its protocol is docs/dev/ren-link.md
 scripts/        Helper scripts such as the version bump and the i18n check
 docs/           Longer guides, such as live notices and crest-notify
 ```
