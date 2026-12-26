@@ -58,7 +58,7 @@ Every JSON object has `t`. A receiver ignores a `t` it does not know and leaves 
 | `notif` | phone | `key` (never cut, as it only goes back; over 1200 bytes the PC leaves the message out), `pkg` (200), `app` (60), `title` (200), `text` (2000), `when` ms, `reply` whether it can be answered; the same `key` again replaces it |
 | `icon` | phone | `pkg`, `png` base64 of at most 20 KB, once per connection before the first `notif` of that app |
 | `gone` | phone | `key` |
-| `replied` | phone | `key`, `ok`: whether a `reply` went to its app |
+| `replied` | phone | `key`, `ok`: whether a `reply` went to its app, `held`: the app has not taken it after 3 s, as one that Android has frozen. Sent again without `held` once it has. A phone that is too old for `held` leaves it out |
 | `cmd` | PC | `do`: `play`, `pause`, `next`, `prev` |
 | `reply` | PC | `key`, `text` (2000) |
 | `dismiss` | PC | `key` |

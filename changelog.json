@@ -1,5 +1,12 @@
 [
   {
+    "version": "2.10.2",
+    "date": "2026-12-27",
+    "items": [
+      { "en": "A reply from the Phone tool that its app has not taken yet says so under the notification until it has. Needs Ren Link 2.10.2 on the phone", "section": "tools" }
+    ]
+  },
+  {
     "version": "2.10.1",
     "date": "2026-12-27",
     "items": [
