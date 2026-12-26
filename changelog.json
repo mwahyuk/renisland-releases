@@ -1,5 +1,19 @@
 [
   {
+    "version": "2.9.0",
+    "date": "2026-12-26",
+    "items": [
+      { "en": "Notices grow the notch to a size between closed and open, with larger text and buttons. Pointing at one no longer opens the notch, so its close button can be reached; a click on its text still opens what it is about", "section": "notices" },
+      { "en": "A prayer time's notice stays for a minute, or as long as your own sound file plays, instead of ten minutes, and the one before it for half a minute", "section": "prayer" },
+      { "en": "With Step aside for the pointer on, the notch makes way again while a notice stays: after its first four seconds, unless the pointer is on it", "section": "open" },
+      { "en": "Open apps that are not pinned can be dragged to another place on the dock too: among each other to put them in order, or among the pinned ones to pin them there", "section": "taskbar" },
+      { "en": "Ren Link has a new app: a floating bar with four places of your choice and a menu with all of them, a page of the day, the whole lyrics with a tap to jump to a line, and the direction of the qibla", "section": "tools" },
+      { "en": "Ren Link's island opens the page of what it shows, says for a moment what that is, and can keep the line being sung below the notch. A look of glass is new too", "section": "tools" },
+      { "en": "Ren Link can hide Android's own pop-ups, so a notification no longer shows twice, and then sounds and vibrates for them itself", "section": "tools" },
+      { "en": "On the phone, a time typed with a to-do sets its reminder, as in \"rapat besok jam 9\", and notes can be pinned", "section": "tools" }
+    ]
+  },
+  {
     "version": "2.8.1",
     "date": "2026-12-26",
     "items": [
