@@ -1,5 +1,12 @@
 [
   {
+    "version": "2.10.1",
+    "date": "2026-12-27",
+    "items": [
+      { "en": "Ren Link says when an app has not taken your reply yet, as on phones that put apps to sleep, and offers to open it, which lets the reply through", "section": "tools" }
+    ]
+  },
+  {
     "version": "2.10.0",
     "date": "2026-12-26",
     "items": [
