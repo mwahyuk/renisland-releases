@@ -1,5 +1,17 @@
 [
   {
+    "version": "2.7.1",
+    "date": "2026-12-26",
+    "items": [
+      {
+        "en": "The pet beside the notch no longer keeps the graphics card busy at every refresh of the monitor. That lowers the load at rest and the risk of a frozen Dock followed by a flash"
+      },
+      {
+        "en": "If the graphics process still fails, RenIsland notes it in its crash log and leaves the live glass off until the next start"
+      }
+    ]
+  },
+  {
     "version": "2.7.0",
     "date": "2026-12-24",
     "items": [
