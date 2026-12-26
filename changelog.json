@@ -1,5 +1,12 @@
 [
   {
+    "version": "2.8.1",
+    "date": "2026-12-26",
+    "items": [
+      { "en": "Ren Link: the island's pages take another place by holding one and dragging it, or at once by the dots on its left", "section": "tools" }
+    ]
+  },
+  {
     "version": "2.8.0",
     "date": "2026-12-26",
     "items": [
