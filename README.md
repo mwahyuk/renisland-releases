@@ -5,23 +5,25 @@
 <h1 align="center">RenIsland</h1>
 
 <p align="center">
-  <b>A notch · A top bar · A dock, all in one style</b>
+  <b>A notch · A top bar · A dock · An app for your phone, all in one style</b>
 </p>
 
 <p align="center">
   A Windows desktop app that puts a dynamic island at the top of your screen: music, timers, notices and<br>
-  over 30 small tools, with a menu bar like on a Mac, in a black, white and red look inspired by Nothing.
+  40 tools to choose from, with a menu bar like on a Mac, in a black, white and red look inspired by Nothing.<br>
+  Ren Link, its Android app, brings an island to your phone and connects the two.
 </p>
 
 <p align="center">
   <a href="https://github.com/mwahyuk/renisland-releases/releases/latest"><img src="https://img.shields.io/github/v/release/mwahyuk/renisland-releases?label=latest&color=0a0a0a&style=for-the-badge" alt="Latest version"></a>
   <img src="https://img.shields.io/badge/Windows-64--bit-1d4ed8?style=for-the-badge" alt="Windows 64-bit">
+  <img src="https://img.shields.io/badge/Android-10%2B-1d4ed8?style=for-the-badge" alt="Android 10 or later">
   <a href="https://github.com/mwahyuk/renisland-releases/releases"><img src="https://img.shields.io/github/downloads/mwahyuk/renisland-releases/total?label=downloads&color=047857&style=for-the-badge" alt="Total downloads"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-d71921?style=for-the-badge" alt="License GPL-3.0"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/mwahyuk/renisland-releases/releases/latest"><b>Download RenIsland for Windows</b></a>
+  <a href="https://github.com/mwahyuk/renisland-releases/releases/latest"><b>Download RenIsland for Windows and Ren Link for Android</b></a>
 </p>
 
 <p align="center">
@@ -58,12 +60,25 @@
 - **Music:** cover, controls, an equalizer that follows the sound, and synced lyrics.
 - **Time:** timers and focus rounds, clocks for up to 12 cities, a calendar (ICS or CalDAV) with a join button, break reminders, habits and water.
 - **Writing and files:** to-dos with reminders, notes, a scratchpad, clipboard history that is never written to disk, a shelf for files, and sharing files, text and links with your phone both ways by QR code.
-- **Your Android phone:** its battery, song and notifications in the notch, and files both ways, through its own app Ren Link, which has an island for the phone too.
+- **Your Android phone:** its battery, song and notifications in the notch, with answers from the PC, and text and files both ways, through [Ren Link](#ren-link-for-android).
 - **Everyday:** weather, prayer times for Indonesia with a reminder and your own call to prayer, a notebook calculator, unit and currency converter, a colour picker, a translator and a launcher.
 - **For developers:** a terminal, hardware readings, listening ports, AI usage limits, a chat with your own API key or a local model, Claude Code sessions, GitHub and LeetCode activity.
 - **Capture:** screenshots, screen and sound recordings, a camera mirror, and finding text on the screen.
 - **Notices:** Windows notifications in the notch with their history, and `crest-notify`, a command that lets your scripts send their own.
 - **Vault and presentation mode:** passwords and 2FA codes behind a PIN or Windows Hello, and one switch that hides private things while you share the screen.
+- **A tool menu** (off at first, in **Settings → Open notch**) for a notch with many tools: search, groups, and favourites on the bar.
+
+### Ren Link for Android
+
+Ren Link is RenIsland's app for the phone. It draws an island around the front camera, and it works without a PC too.
+
+- **The island** shows the song, a new notification, a call, a timer, navigation, a download or the minutes left before a prayer. A tap opens it, with pages for the calendar, to-dos, notes, bookmarks, prayer times and radio.
+- **Notifications in full:** all of the text, a chat's last messages, pictures and **Reply**. The ones that are gone can be found again for 30 days.
+- **Music with lyrics,** one line at a time below the camera if you like.
+- **With your PC:** the phone's notifications and song in the notch, text and files both ways, a button that makes the phone ring and, once you allow them on both sides, the same to-dos and notes on both and control of the PC's song and volume.
+- **Encrypted, on your own Wi-Fi.** There is no account and no server in between.
+
+[docs/ren-link.md](docs/ren-link.md) explains how to install it, what each permission is for, and what to do when something does not work.
 
 ### Make it yours
 
@@ -75,7 +90,15 @@
 - **Any edge, any monitor:** size of the notch and of each panel, and rules per app and for full-screen windows.
 - **13 languages** and **plugins** you write in HTML, CSS and JavaScript ([docs/plugins.md](docs/plugins.md)).
 
-Every tool and setting is described in [docs/features.md](docs/features.md).
+### Guides
+
+| Guide | What is in it |
+| --- | --- |
+| [Features](docs/features.md) | Every tool and setting |
+| [Ren Link](docs/ren-link.md) | The phone app: install, pair, permissions, problems |
+| [Privacy](PRIVACY.md) | Every request, where it goes and when |
+| [Plugins](docs/plugins.md), [themes](docs/themes.md) and [notices](docs/notices.md) | Making your own, and sending notices from scripts |
+| [Contributing](CONTRIBUTING.md) | Building from the source |
 
 ## Install
 
@@ -85,16 +108,25 @@ Every tool and setting is described in [docs/features.md](docs/features.md).
 
 The installer sets RenIsland up for the Windows user who is signed in and needs no admin rights. To check a download, compare it with the release's `SHA256SUMS`, for example with `Get-FileHash` in PowerShell.
 
+### On the phone
+
+1. Open the same [release page](https://github.com/mwahyuk/renisland-releases/releases/latest) on the phone, download `RenLink_<version>.apk` and open it. Android asks once whether the browser may install apps.
+2. Open Ren Link and allow what its first page lists. [The guide](docs/ren-link.md#install) helps when Android calls a permission a restricted setting.
+3. To connect the PC, switch **Phone** on in **Settings → Choose tools**, open it, click **Pair a phone** and scan the code with Ren Link. Both have to be on the same Wi-Fi.
+
 ### Requirements
 
 - Windows 10 or 11, 64-bit. RenIsland is built and tested on Windows 11.
 - WebView2, which is part of Windows 11. The installer fetches it if it is missing.
+- For Ren Link, a phone with Android 10 or later.
 
 ## Updates
 
 RenIsland looks for a new version every 4 hours, and the closed notch says when there is one. A click shows what changed and an **Update now** button. You can turn the check off, or look right away, in **Settings → General → Updates**.
 
 Updates are signed, and RenIsland refuses an installer whose signature does not match.
+
+Ren Link says on its **Home** page when there is a new version. Install the new file over the old one, and your data and the pairing stay. A new feature that works across the two needs the new version on both.
 
 ## Data and privacy
 
@@ -104,6 +136,8 @@ Updates are signed, and RenIsland refuses an installer whose signature does not 
 | Screenshots | `Pictures\Screenshots`, as Windows does |
 | Recordings | `Videos\RenIsland` and `Music\RenIsland` |
 | API keys and passwords | Windows Credential Manager |
+| Files from the phone | `Downloads\RenIsland` |
+| What Ren Link keeps | The app's own storage on the phone, left out of Android's backup |
 
 - There is no account, no tracking and no usage count.
 - On its own RenIsland goes online only for the weather in Overview, the update check and the usage limits of AI services you are signed in to. Everything else waits until you set it up.
