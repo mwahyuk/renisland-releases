@@ -55,13 +55,15 @@ Every JSON object has `t`. A receiver ignores a `t` it does not know and leaves 
 | `battery` | phone | `level` 0 to 100, `charging` |
 | `media` | phone | `title` (200), `artist` (200), `app` (60), `playing`, `pos` ms, `dur` ms (0: unknown), `art` id or null, `skips` (false: no next song, as on the radio; true when left out); `title` null when nothing plays |
 | `art` | phone | `id` text, `jpg` base64 of a JPEG of at most 40 KB, sent once before the first `media` that names it |
-| `notif` | phone | `key` (never cut, as it only goes back; over 1200 bytes the PC leaves the message out), `pkg` (200), `app` (60), `title` (200), `text` (2000), `when` ms, `reply` whether it can be answered; the same `key` again replaces it |
+| `notif` | phone | `key` (never cut, as it only goes back; over 1200 bytes the PC leaves the message out), `pkg` (200), `app` (60), `title` (200), `text` (2000), `when` ms, `reply` whether it can be answered, `open` whether the phone opens it when asked (false when left out, as by an older phone); the same `key` again replaces it |
 | `icon` | phone | `pkg`, `png` base64 of at most 20 KB, once per connection before the first `notif` of that app |
 | `gone` | phone | `key` |
 | `replied` | phone | `key`, `ok`: whether a `reply` went to its app, `held`: the app has not taken it after 3 s, as one that Android has frozen. Sent again without `held` once it has. A phone that is too old for `held` leaves it out |
 | `cmd` | PC | `do`: `play`, `pause`, `next`, `prev` |
 | `reply` | PC | `key`, `text` (2000) |
 | `dismiss` | PC | `key` |
+| `open` | PC | `key`: open on the phone what this notification is about, only sent where its `open` is true |
+| `opened` | phone | `key`, `ok`: whether it did. Not while the phone is locked or its screen is off |
 | `text` | both | `text` (65536 bytes of UTF-8 at most), goes to the other clipboard |
 | `ring` | PC | `on`: ring loudly, or stop |
 | `ringing` | phone | `on`: whether it does. A phone that is too old for `ring` sends nothing, which the PC tells its user after 4 s |

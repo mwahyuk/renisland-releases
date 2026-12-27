@@ -1,5 +1,17 @@
 [
   {
+    "version": "2.11.0",
+    "date": "2026-12-27",
+    "items": [
+      { "en": "A phone notification can be opened: from Ren Link's card, from its list, and from the Phone tool, which opens it on the phone while that is unlocked. Needs Ren Link 2.11 on the phone", "section": "tools" },
+      { "en": "The notch no longer stays open after the pointer leaves one opened by hovering", "section": "open" },
+      { "en": "The notch stays centred when it moves between monitors with different scaling", "section": "open" },
+      { "en": "Start with Windows works from a folder with a space in its path, and repairs an entry that points to an old place", "section": "open" },
+      { "en": "The calendar reads a repeat on the last Sunday of a month when it is written as the month's last seven days", "section": "tools" },
+      { "en": "The day's timeline marks the repeated hour when the clocks go back", "section": "tools" }
+    ]
+  },
+  {
     "version": "2.10.2",
     "date": "2026-12-27",
     "items": [
